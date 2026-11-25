@@ -1,0 +1,11 @@
+Estructura del proyecto:
+Proyecto_final_ml/
+├── 00_split.ipynb
+├── 01_EDA.ipynb
+├── 02_preprocessing.ipynb
+├── 03_ModelSelection.ipynb
+├── requirements.txt
+├── Data/
+│   ├── Raw/       (creditcard.csv, train.csv, test.csv)
+│   └── Cleaned/   (train_clean.csv, test_clean.csv)
+└── Models/        (scaler.sav, modelo_final.sav, columnas_modelo.sav)
